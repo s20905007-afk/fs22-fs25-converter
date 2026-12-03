@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: fs22-fs25-mod-converter
+    runtime: docker
+    plan: starter
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
